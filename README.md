@@ -6,9 +6,11 @@ Home Assistant custom component for control TP-Link Easy Smart switches over LAN
 [![License](https://img.shields.io/github/license/vmakeev/hass_tplink_easy_smart)](https://github.com/vmakeev/hass_tplink_easy_smart/blob/master/LICENSE.md)
 ![Active installations](https://raw.githubusercontent.com/vmakeev/custom_badges_updater/main/tplink_easy_smart.svg)
 
-[![Release](https://img.shields.io/github/v/release/vmakeev/hass_tplink_easy_smart)](https://github.com/vmakeev/hass_tplink_easy_smart/releases/latest)
-[![ReleaseDate](https://img.shields.io/github/release-date/vmakeev/hass_tplink_easy_smart)](https://github.com/vmakeev/hass_tplink_easy_smart/releases/latest)
-![Maintained](https://img.shields.io/maintenance/yes/2023)
+[![Release](https://img.shields.io/github/v/release/matanmesika/hass_tplink_easy_smart)](https://github.com/matanmesika/hass_tplink_easy_smart/releases/latest)
+
+> **Maintained fork** of [vmakeev/hass_tplink_easy_smart](https://github.com/vmakeev/hass_tplink_easy_smart) by Vladimir Makeev. The original repository has had no updates since February 2026; this fork adds recovery from dropped connections, removes a deprecated config flow constant before Home Assistant 2027.5, and adds a "Ports up" sensor. See [CHANGELOG.md](CHANGELOG.md).
+>
+> Install with HACS: **Custom repositories** → `https://github.com/matanmesika/hass_tplink_easy_smart`, type **Integration**. If the original is installed, remove it first (both use the `tplink_easy_smart` domain); existing entries keep working.
 
 ## Key features
 
@@ -72,6 +74,7 @@ Advanced settings include:
 
 * Network information ([read more](docs/sensors.md#network-information))
 * PoE consumption ([read more](docs/sensors.md#poe-consumption))
+* Ports up ([read more](docs/sensors.md#ports-up))
 
 ## Binary sensors
 
